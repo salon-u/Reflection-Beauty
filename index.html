@@ -75,5 +75,11 @@
   <script>
     const progress=document.getElementById('progress'),nav=document.getElementById('nav');function updateScroll(){const top=window.scrollY||document.documentElement.scrollTop,total=document.documentElement.scrollHeight-window.innerHeight,pct=total>0?(top/total)*100:0;progress.style.width=pct+'%';nav.style.boxShadow=top>14?'0 14px 42px rgba(185,98,126,.13)':'none'}window.addEventListener('scroll',updateScroll,{passive:true});updateScroll();const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('show');observer.unobserve(entry.target)}})},{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
   </script>
+
+  <!-- Vercel Web Analytics -->
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

@@ -1,0 +1,30 @@
+{
+  "name": "reflection-beauty",
+  "version": "1.0.0",
+  "description": "Reflection Beauty & Hair Care - Beauty Parlour & Makeup Artist website",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static site - no build required'",
+    "test": "echo \"No tests specified\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/salon-u/Reflection-Beauty.git"
+  },
+  "keywords": [
+    "beauty",
+    "salon",
+    "makeup",
+    "hair-care"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/salon-u/Reflection-Beauty/issues"
+  },
+  "homepage": "https://github.com/salon-u/Reflection-Beauty#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
